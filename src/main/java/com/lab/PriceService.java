@@ -11,3 +11,5 @@ public class PriceService {
         return quantity > 10 ? gross * 0.9 : gross;
     }
 }
+
+// touched for the env-exclude test
