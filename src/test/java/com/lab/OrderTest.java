@@ -35,4 +35,12 @@ class OrderTest {
         set.add(new Order("A1", "x", 2.0, 5));
         assertEquals(1, set.size());
     }
+
+    @Test
+    void anOrderIsNeverEqualToSomethingThatIsNotAnOrder() {
+        Order a = new Order("A1", "x", 1.0, 1);
+        assertNotEquals(a, "A1");
+        assertNotEquals(a, null);
+        assertFalse(a.equals(new Object()));
+    }
 }
